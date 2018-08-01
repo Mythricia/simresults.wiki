@@ -15,15 +15,10 @@ Here are some notable pages you may want to start at:
 ---
 
 ### Issues and Suggestions
-* If you have a GitHub account, feel free to [create a new _Issue_](new-issue) with the changes or additions you have!
+
+* If you have a GitHub account, feel free to [create a new _Issue_](new-issue) outlining any changes or additions!
 * Otherwise *just poke me on Discord or Battle.net*
 
-
-
-
----
-
-> Written by Avael#2276 @ Argent Dawn EU
 
 
 [good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
