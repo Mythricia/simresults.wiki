@@ -16,7 +16,7 @@ Here are some notable pages you may want to start at:
 
 ### Issues and Suggestions
 
-* If you have a GitHub account, feel free to [create a new _Issue_](new-issue) outlining any changes or additions!
+* If you have a GitHub account, feel free to [create a new _Issue_](https://github.com/Mythricia/simresults/issues/new/) outlining any changes or additions!
 * Otherwise *just poke me on Discord or Battle.net*
 
 
@@ -26,4 +26,3 @@ Here are some notable pages you may want to start at:
 [sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types/
 [sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results/
 [practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application/
-[new-issue]: https://github.com/Mythricia/simresults/issues/new/
