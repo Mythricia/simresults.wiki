@@ -21,9 +21,9 @@ Here are some notable pages you may want to start at:
 
 
 
-[good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
-[sim-tools]: https://github.com/Mythricia/simresults/wiki/Sim-tools
-[sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types
-[sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results
-[practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application
-[new-issue]: https://github.com/Mythricia/simresults/issues
+[good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know/
+[sim-tools]: https://github.com/Mythricia/simresults/wiki/Sim-tools/
+[sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types/
+[sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results/
+[practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application/
+[new-issue]: https://github.com/Mythricia/simresults/issues/new/
