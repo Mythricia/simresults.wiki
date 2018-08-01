@@ -1,0 +1,1 @@
+This is a guide to simulating your characters and using sim results _properly_. Please see the table of contents on the right if you are looking for something specific, otherwise feel free to read through this from top to bottom, and you'll learn everything you need to know, and probably a lot of things that you didn't need to know.
