@@ -11,6 +11,7 @@ Here are some notable pages you may want to start at:
 * [Types of simulations and results](sim-types)
 * [How to understand and use sim results](sim-results)
 * [Applying what you learn from sims in practice](practical-app)
+* '> [Bonus: Stat Weights are BAD](about-stat-weights)
 
 ---
 
@@ -26,3 +27,4 @@ Here are some notable pages you may want to start at:
 [sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types/
 [sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results/
 [practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application/
+[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights/
