@@ -6,7 +6,7 @@ Please see the table of contents on the right if you are looking for something s
 
 Here are some notable pages you may want to start at:
 
-* [Good-to-know about simulators and their results](good-to-know)
+* [Good-to-know about simulators and their results](good-know)
 * [Popular simulation tools, and how to use them](sim-tools)
 * [Types of simulations and results](sim-types)
 * [How to understand and use sim results](sim-results)
@@ -22,9 +22,9 @@ Here are some notable pages you may want to start at:
 
 
 
-[good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know/
-[sim-tools]: https://github.com/Mythricia/simresults/wiki/Sim-tools/
-[sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types/
-[sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results/
-[practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application/
-[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights/
+[good-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
+[sim-tools]: https://github.com/Mythricia/simresults/wiki/Sim-tools
+[sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types
+[sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results
+[practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application
+[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights
