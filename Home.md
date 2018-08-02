@@ -6,25 +6,26 @@ Please see the table of contents on the right if you are looking for something s
 
 Here are some notable pages you may want to start at:
 
-* [Good-to-know about simulators and their results](good-know)
-* [Popular simulation tools, and how to use them](sim-tools)
-* [Types of simulations and results](sim-types)
-* [How to understand and use sim results](sim-results)
-* [Applying what you learn from sims in practice](practical-app)
-* \> [Bonus: Stat Weights are BAD](about-stat-weights)
+* [Good-to-know about simulators and their results][good-to-know]
+* [Popular simulation tools, and how to use them][sim-tools]
+* [Types of simulations and results][sim-types]
+* [How to understand and use sim results][sim-results]
+* [Applying what you learn from sims in practice][practical-app]
+* \> [Bonus: Stat Weights are BAD][about-stat-weights]
 
 ---
 
 ### Issues and Suggestions
 
-* If you have a GitHub account, feel free to [create a new _Issue_](https://github.com/Mythricia/simresults/issues/new/) outlining any changes or additions!
+* If you have a GitHub account, feel free to [create a new _Issue_][new-issue] outlining any changes or additions!
 * Otherwise *just poke me on Discord or Battle.net*
 
 
 
-[good-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
+[good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
 [sim-tools]: https://github.com/Mythricia/simresults/wiki/Sim-tools
 [sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types
 [sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results
 [practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application
 [about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights
+[new-issue]: https://github.com/Mythricia/simresults/issues/new/

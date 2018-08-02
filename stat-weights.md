@@ -14,7 +14,7 @@ Unfortunately, stat weights are very easy to understand, which means tons of peo
 ------
 
 
-Over at the AskMrRobot blog, they've done a great deal of explaining why the above is true, and you can read a thorough, and long, explanation there. It's not really an advertisement for AskMrRobot, it's just generally good information that is universally true. You can find [the relevant article about stat weights here](http://blog.askmrrobot.com/machine-learning/).
+Over at the AskMrRobot blog, they've done a great deal of explaining why the above is true, and you can read a thorough, and long, explanation there. It's not really an advertisement for AskMrRobot, it's just generally good information that is universally true. You can find [the relevant article about stat weights here][amr-statweight-post].
 
 
 
@@ -22,8 +22,9 @@ Over at the AskMrRobot blog, they've done a great deal of explaining why the abo
 
 So after all this effort explaining why stat weights are bad and wrong, I'm going to tell you that stat weights are not useless. Well, that's life, nothing is ever simple.
 
-Stat weights, when properly understood, can provide a decent *idea* of what gear is an upgrade, and what isn't, when you're staring at two different items and trying to decide which one to pick. Addons like Pawn (which I use myself) can display the rankings of items based on their stats in tooltips, and it makes it easy and fast to make choices. But that's really all it is - an easy and quick "best guess" at what is better. To truly find out, you have to run simulations... And as explain on the [page about simulators](good-to-know), you have to take even those results with a grain of salt and apply some common sense.
+Stat weights, when properly understood, can provide a decent *idea* of what gear is an upgrade, and what isn't, when you're staring at two different items and trying to decide which one to pick. Addons like Pawn (which I use myself) can display the rankings of items based on their stats in tooltips, and it makes it easy and fast to make choices. But that's really all it is - an easy and quick "best guess" at what is better. To truly find out, you have to run simulations... And as explain on the [page about simulators][good-to-know], you have to take even those results with a grain of salt and apply some common sense.
 
 At the end of the day, stat *priorities* are still useful, but you should be aware that they are basically a quick and cheap 'Get Out of Jail Free' card, and that if you are making important choices about your character, the mantra should always be; **sim it.**
 
 [good-to-know]: https://github.com/Mythricia/simresults/wiki/Good-to-know
+[amr-statweight-post]: http://blog.askmrrobot.com/machine-learning/
