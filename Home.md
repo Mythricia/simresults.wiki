@@ -1,5 +1,11 @@
 # This is a guide to simulating your characters and using sim results _properly._
 
+---------
+```diff
+- !! THIS IS A WORK IN PROGRESS !!
+```
+---------
+
 It is mainly aimed at those who play DPS specs, since simulations for Tanks and Healers are usually very situational and their usefulness is questionable due to the nature of those roles.
 
 Please see the table of contents on the right if you are looking for something specific, otherwise feel free to read through this from top to bottom, and you'll learn everything you need to know, and probably a lot of things that you didn't need to know.
