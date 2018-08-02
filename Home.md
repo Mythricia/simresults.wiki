@@ -3,6 +3,7 @@
 ---------
 ```diff
 - !! THIS IS A WORK IN PROGRESS !!
++ !! THIS CONTAINS A LOT OF TEXT, it will be trimmed down and condensed once I have spilled my thoughts all over the wiki. Suggestions as to what is unnecessary is welcome.
 ```
 ---------
 
