@@ -20,5 +20,7 @@ What is less obvious to people however, is that it also affects things like stat
 
 It's important to always keep this in mind. Understand **WHY** you get the results that you are getting, from a simulator. Understand what aspect of the results you can make use of, and which aspects are maybe highly situational, and so on.
 
+This is the major point of this guide - how to make practical use of the information you get out of simulators.
+
 
 [about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights
