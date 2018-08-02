@@ -1,6 +1,4 @@
-# Stat Weights are bad
-
-> This might sound a little sensationalist, but really, it isn't. Stat weights, something that every raider and most WoW players in general are probably familiar with, are actually a very poor way to look at gear and character power in general. In the last few years, the theorycrafting community in general has pretty much agreed that stat weights are not hugely useful in figuring out how to gear a character, and how to pick between upgrades, and especially terrible when it comes to trying to pick a best-in-slot set from a raid tier or anything like that.
+This might sound a little sensationalist, but really, it isn't. Stat weights, something that every raider and most WoW players in general are probably familiar with, are actually a very poor way to look at gear and character power in general. In the last few years, the theorycrafting community in general has pretty much agreed that stat weights are not hugely useful in figuring out how to gear a character, and how to pick between upgrades, and especially terrible when it comes to trying to pick a best-in-slot set from a raid tier or anything like that.
 
 In summary, stat weights are bad, because:
 
