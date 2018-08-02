@@ -1,6 +1,6 @@
 # About simulators and their results
 
-There are a few things that you should know about simulators and their results. Although optional reading, this will help you make the most of your simulations, and also help you avoid mis-interpreting the results like so many people often do! Or if you're just a geek and you enjoy, y'know, knowledge, then maybe it'll be interesting reading.
+There are a few things that you should know about simulators and their results. Although optional reading, this will help you make the most of your simulations, and also help you avoid mis-interpreting the results like so many people often do! Or if you're just a geek and you enjoy, y'know, knowledge, then maybe it'll be interesting reading. If not, you can skip this and move on to the next page.
 
 
 ------
