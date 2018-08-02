@@ -27,5 +27,5 @@ Here are some notable pages you may want to start at:
 [sim-types]: https://github.com/Mythricia/simresults/wiki/Sim-types
 [sim-results]: https://github.com/Mythricia/simresults/wiki/Sim-results
 [practical-app]: https://github.com/Mythricia/simresults/wiki/practical-application
-[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights
+[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/Stat-Weights-are-BAD
 [new-issue]: https://github.com/Mythricia/simresults/issues/new/

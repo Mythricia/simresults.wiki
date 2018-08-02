@@ -23,4 +23,4 @@ It's important to always keep this in mind. Understand **WHY** you get the resul
 This is the major point of this guide - how to make practical use of the information you get out of simulators.
 
 
-[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/stat-weights
+[about-stat-weights]: https://github.com/Mythricia/simresults/wiki/Stat-Weights-are-BAD
