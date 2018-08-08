@@ -6,6 +6,7 @@ There are quite a lot of tools available nowadays, but generally speaking here's
 * [Raidbots][raidbots]
 * [AskMrRobot (AMR)][mrrobot]
 * [SimulationCraft (SimC)][simc]
+* Spreadsheets / Website tools for specific specs ([see bottom of this page](#spreadsheets))
 
 The interesting thing here is that these are all essentially the same thing, just wrapped with a different interface.
 
@@ -32,6 +33,9 @@ SimC has a **lot** of options, many of which are hidden behind config files or c
 Since SimC is a program that you download and run on your own, it's also important to keep it up to date. If you don't update it, it's not going to give you up-to-date results, which makes sense. So, always check if it's up to date, before you do anything with it!
 
 
+
+## Spreadsheets and other similar tools
+Brief explanation that these are **not simulators** and while certainly useful, are not the same thing.
 
 
 
