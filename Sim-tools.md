@@ -35,11 +35,15 @@ Since SimC is a program that you download and run on your own, it's also importa
 
 
 ## Spreadsheets and other similar tools
-Brief explanation that these are **not simulators** and while certainly useful, are not the same thing.
+There are a *lot* of different neat tools out there to help with character development. Complex spreadsheets, website such as ShadowCraft and FemaleDwarf (Hunter tool), other tools such as Rawr and so on, were good tools in their time. But they are **not** simulators. They are not the same thing.
 
+A spreadsheet or similar formulaic tool, as the name suggests, is really just a complex formula that tries to calculate a result based on a bunch of input values. With the same input, the result will be the same, every time. That might seem nice, but in reality, things don't work that way. And this ends up being *really important* when talking about synergies and situational awareness of how a spec is played. The only way to take all these things into account, is to actually simulate it. Hence, SimulationCraft was born.
+
+There was a great article written on this ["Formulation vs Simulation" over on the SimC GitHub Wiki][formvssim], and if you care to dive deeper into the difference and why Simulation has become much more relevant over the years, feel free to read the post there!
 
 
 [raidbots]: https://www.raidbots.com
 [mrrobot]: https://www.askmrrobot.com
 [simc]: http://www.simulationcraft.org
 [spreadsheets]: #spreadsheets-and-other-similar-tools
+[formvssim]: https://github.com/simulationcraft/simc/wiki/FormulationVsSimulation
