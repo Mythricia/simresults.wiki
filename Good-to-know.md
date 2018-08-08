@@ -8,7 +8,7 @@ There are a few things that you should know about simulators and their results. 
 
 ## Modern Simulators are **really accurate**, but not very realistic
 
-This might seem obvious, but there are a lot of people who don't believe simulators like SimCraft or AskMrRobot etc are actually very realistic or "accurate", because they don't see the same results in-game as the simulators are suggesting. Which is a fair observation, but the conclusion is misguided.
+This might seem obvious, but there are a lot of people who don't believe that simulators like SimCraft or AskMrRobot are realistic or "accurate", because they don't see the same results in-game as the simulators are suggesting. Which is a fair observation, but the conclusion is misguided.
 
 Modern, well-developed simulators like SimCraft and AskMrRobot (which itself uses tech very similar to SimC behind the curtains), are really very accurate and mimic the game extremely closely. The problem however is that it's hard to replicate the *circumstances* of the real game. The simulators either mimic a completely static fight with no movement and no mechanics, or they create a very simplistic model of a fight (move for 5 seconds every 30 seconds, a new add spawns every 1 minute, etc). Even at the best of times, these are pretty bad approximations of real WoW gameplay.
 
