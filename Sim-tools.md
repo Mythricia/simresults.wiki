@@ -1,4 +1,4 @@
-# Simulators and tools
+# Simulators and tools of the trade
 
 There are quite a lot of tools available nowadays, but generally speaking here's what you might have heard of or used already:
 
