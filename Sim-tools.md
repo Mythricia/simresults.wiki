@@ -6,7 +6,7 @@ There are quite a lot of tools available nowadays, but generally speaking here's
 * [Raidbots][raidbots]
 * [AskMrRobot (AMR)][mrrobot]
 * [SimulationCraft (SimC)][simc]
-* Spreadsheets / Website tools for specific specs ([see bottom of this page](#spreadsheets))
+* Spreadsheets / Website tools for specific specs ([see bottom of this page](#spreadsheets-and-other-similar-tools))
 
 The interesting thing here is that these are all essentially the same thing, just wrapped with a different interface.
 
